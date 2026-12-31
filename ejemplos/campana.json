@@ -1,0 +1,26 @@
+{
+  "sender": "Sofía Marín",
+  "subject": "Rutas de reparto",
+  "phrases": [
+    "Ruta Clara ordena las entregas del día según la zona y el horario de cada cliente.",
+    "Se prueba con las rutas de una semana, sin cambiar el sistema actual.",
+    "¿Te sirve una llamada de 20 minutos la próxima semana?",
+    "Si prefieres no recibir mensajes, respóndeme «no» y no vuelvo a escribirte."
+  ],
+  "prospects": [
+    { "id": "valle-azul", "company": "Distribuidora Valle Azul", "vehicles": 22, "contact": { "name": "Marisol Cano", "role": "Gerente de Operaciones", "email": "marisol@valleazul.example", "decides": "sí" }, "relation": "evento",
+      "facts": [ { "id": "h1", "text": "Distribuidora Valle Azul abrió en noviembre una segunda bodega, en la zona este.", "source": "Nota en su sitio web", "date": "2026-11-28" }, { "id": "h2", "text": "Busca 4 conductores para reparto.", "source": "Oferta de empleo", "date": "2026-12-05" } ], "lastContact": null, "optOut": false },
+    { "id": "nueve-lunas", "company": "Farmacias Nueve Lunas", "vehicles": 14, "contact": { "name": "Andrés Polo", "role": "Director Comercial", "email": "andres@nuevelunas.example", "decides": "sí" }, "relation": "referido",
+      "facts": [ { "id": "h1", "text": "Farmacias Nueve Lunas ofrece entrega a domicilio en sus 9 sucursales.", "source": "Su sitio web", "date": "2026-12-08" } ], "lastContact": null, "optOut": false },
+    { "id": "trigal-sur", "company": "Panificadora Trigal Sur", "vehicles": 31, "contact": { "name": "Rebeca Solís", "role": "Gerente General", "email": "rebeca@trigalsur.example", "decides": "sí" }, "relation": "referido",
+      "facts": [ { "id": "h1", "text": "Trigal Sur empezó a surtir supermercados en diciembre.", "source": "Nota de prensa", "date": "2026-12-03" } ], "lastContact": "2026-06-10", "optOut": true },
+    { "id": "punto-cardinal", "company": "Ferretería Punto Cardinal", "vehicles": 9, "contact": { "name": "Julián Mora", "role": "Jefe de Logística", "email": "julian@puntocardinal.example", "decides": "influye" }, "relation": "ninguna",
+      "facts": [ { "id": "h1", "text": "Punto Cardinal promete entrega en 24 horas para materiales de obra.", "source": "Su sitio web", "date": "2026-11-20" } ], "lastContact": null, "optOut": false },
+    { "id": "monte-claro", "company": "Lácteos Monte Claro", "vehicles": 48, "contact": { "name": "Patricia Lemos", "role": "Gerente de Distribución", "email": "patricia@monteclaro.example", "decides": "sí" }, "relation": "ninguna",
+      "facts": [ { "id": "h1", "text": "Monte Claro renovó 12 camiones refrigerados.", "source": "Nota de prensa", "date": "2025-10-14" }, { "id": "h2", "text": "Monte Claro reparte a 300 tiendas cada semana.", "source": "Memoria anual", "date": "2026-09-30" } ], "lastContact": null, "optOut": false },
+    { "id": "casa-tilo", "company": "Muebles Casa Tilo", "vehicles": 6, "contact": { "name": "Gabriel Ortiz", "role": "Encargado de Entregas", "email": "gabriel@casatilo.example", "decides": "influye" }, "relation": "evento",
+      "facts": [ { "id": "h1", "text": "Casa Tilo entrega y arma muebles los fines de semana desde octubre.", "source": "Publicación en redes", "date": "2026-10-18" } ], "lastContact": "2026-12-03", "optOut": false },
+    { "id": "fuente-norte", "company": "Agua Fuente Norte", "vehicles": 17, "contact": { "name": "Lorena Díaz", "role": "Gerente General", "email": "lorena@fuentenorte.example", "decides": "sí" }, "relation": "ninguna",
+      "facts": [ { "id": "h1", "text": "Fuente Norte amplió el reparto de botellones a 3 municipios.", "source": "Nota en su sitio web", "date": "2026-10-02" } ], "lastContact": "2026-08-20", "optOut": false }
+  ]
+}
